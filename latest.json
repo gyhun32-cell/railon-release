@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "1.7.1",
-  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.1-49/railon.apk",
-  "notes": "열차 편성도를 KTX 형태로 개선: 유선형 앞머리·창문·출입문·차체 띠 / 해당 호차는 파란색, 다른 편성은 옅은 회색 / 시간표 자동 적용·알람 재예약 기능 유지",
-  "publishedAt": "2026-12-06T03:16:21Z"
+  "versionCode": 50,
+  "versionName": "1.7.2",
+  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.2-50/railon.apk",
+  "notes": "복합 KTX를 유선형 열차 두 대로 표시하고 호차 범위를 편성별로 한 번씩 보여줘요. 해당 편성은 파란색으로 강조해요.",
+  "publishedAt": "2026-12-06T03:36:08Z"
 }
