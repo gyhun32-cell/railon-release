@@ -5,7 +5,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: probe(샘플 확인) 또는 update(변경 감지·적용)
+        description: 코레일과 TAGO 확인 모드
+        type: choice
+        options: [probe, update]
         default: probe
 permissions:
   contents: write
@@ -17,9 +19,22 @@ jobs:
       - uses: actions/setup-node@v5
         with: { node-version: 24 }
       - name: Korail open data
+        id: korail
+        continue-on-error: true
         env:
           KORAIL_SERVICE_KEY: ${{ secrets.KORAIL_SERVICE_KEY }}
-        run: node scripts/korail.mjs ${{ github.event.inputs.mode || 'update' }}
+          MODE: ${{ inputs.mode || 'update' }}
+        run: node scripts/korail.mjs "$MODE"
+      - name: Restore base timetable after a Korail error
+        if: ${{ steps.korail.outcome == 'failure' }}
+        run: git restore -- timetable/data.json timetable/meta.json timetable/check.json notices.json
+      - name: TAGO planned arrivals
+        id: tago
+        continue-on-error: true
+        env:
+          TAGO_SERVICE_KEY: ${{ secrets.TAGO_SERVICE_KEY }}
+          MODE: ${{ inputs.mode || 'update' }}
+        run: node scripts/tago.mjs "$MODE"
       - name: Save changes
         if: ${{ (github.event.inputs.mode || 'update') == 'update' }}
         run: |
@@ -27,3 +42,6 @@ jobs:
           git config user.email "railon-bot@users.noreply.github.com"
           git add -A timetable notices.json
           git diff --cached --quiet || (git commit -m "시간표 점검 $(date -u +%F)" && git push)
+      - name: Report source errors
+        if: ${{ steps.korail.outcome == 'failure' || steps.tago.outcome == 'failure' }}
+        run: exit 1
