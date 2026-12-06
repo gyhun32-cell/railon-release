@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "1.7.2",
-  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.2-50/railon.apk",
-  "notes": "복합 KTX를 유선형 열차 두 대로 표시하고 호차 범위를 편성별로 한 번씩 보여줘요. 해당 편성은 파란색으로 강조해요.",
-  "publishedAt": "2026-12-06T03:36:08Z"
+  "versionCode": 52,
+  "versionName": "1.7.3",
+  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.3-52/railon.apk",
+  "notes": "나주역에서 TAGO로 확인된 열차의 날짜별 도착 예정 시각을 역 시간표와 알람에 적용합니다.",
+  "publishedAt": "2026-12-06T04:40:07.8232480Z"
 }
