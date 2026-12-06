@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "1.6.2",
-  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.6.2-39/railon.apk",
-  "notes": "앱 이름이 '플랫'으로 바뀌었어요(기존 설정·알람 그대로) / 새 앱 아이콘: 도착까지 남은 시간 링 + 열차 / 상단 알람 카드에서 열차 정보가 한 줄로 깔끔하게 나와요",
-  "publishedAt": "2026-11-15T16:14:45.652Z"
+  "versionCode": 47,
+  "versionName": "1.7.0",
+  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.0-47/railon.apk",
+  "notes": "새 시간표 자동 적용·알람 시각 재예약 / 열차 상세 편성도: 해당 호차 강조·다른 편성 회색 / 게임·가로 화면 알람 표시 보완 · 당일 실시간 지연은 미연동",
+  "publishedAt": "2026-12-06T02:32:48Z"
 }
