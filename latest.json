@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "1.7.6",
-  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.6-58/railon.apk",
-  "notes": "큰 알람 카드가 열릴 때 작은 알림이 겹치지 않도록 하고, 카드에서 긴 알람 진동을 직접 반복하도록 개선했습니다.",
-  "publishedAt": "2026-12-07T01:03:03.030Z"
+  "versionCode": 62,
+  "versionName": "1.7.7",
+  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.7-62/railon.apk",
+  "notes": "설정에 오류 진단을 추가했습니다. 알람 카드, 진동 요청, 화면 넘침, 시간표 확인 오류를 기록하고 선택 시 비공개 GitHub에 자동으로 전송합니다.",
+  "publishedAt": "2026-12-07T01:29:30.353Z"
 }
