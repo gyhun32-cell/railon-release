@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "1.7.4",
-  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.4-55/railon.apk",
-  "notes": "가로 화면에서 게임이나 영상 위에 슬림한 상단 알람 배너를 표시합니다.",
-  "publishedAt": "2026-12-06T05:21:05.9569576Z"
+  "versionCode": 56,
+  "versionName": "1.7.5",
+  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.5-56/railon.apk",
+  "notes": "근무 알람 진동이 2초 동안 길게 울리고 0.3초 동안 쉬도록 개선했습니다.",
+  "publishedAt": "2026-12-07T00:46:51.978Z"
 }
