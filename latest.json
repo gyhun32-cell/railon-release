@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "1.7.8",
-  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.8-63/railon.apk",
-  "notes": "설정의 시간표·앱 업데이트에 TAGO 데이터 생성, 확인 결과, 기기 적용 시각과 운행일 범위를 표시합니다.",
-  "publishedAt": "2026-12-07T02:15:46.765Z"
+  "versionCode": 67,
+  "versionName": "1.7.9",
+  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.9-67/railon.apk",
+  "notes": "알람 카드가 가려지면 진동을 멈춥니다. 카드가 열리지 않으면 알림창에서 알람을 확인할 수 있으며 알림 진동은 무한 반복하지 않습니다.",
+  "publishedAt": "2026-12-08T07:30:53.047Z"
 }
