@@ -1,7 +1,7 @@
 {
-  "versionCode": 67,
-  "versionName": "1.7.9",
-  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.9-67/railon.apk",
-  "notes": "알람 카드가 가려지면 진동을 멈춥니다. 카드가 열리지 않으면 알림창에서 알람을 확인할 수 있으며 알림 진동은 무한 반복하지 않습니다.",
-  "publishedAt": "2026-12-08T07:30:53.047Z"
+  "versionCode": 69,
+  "versionName": "1.7.10",
+  "apk": "https://github.com/gyhun32-cell/railon-release/releases/download/v1.7.10-69/railon.apk",
+  "notes": "GitHub 진단 토큰을 암호화된 파일로 백업하고 재설치 후 복원할 수 있습니다.",
+  "publishedAt": "2026-12-15T11:52:21Z"
 }
