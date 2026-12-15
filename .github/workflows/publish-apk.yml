@@ -13,11 +13,11 @@ jobs:
       - uses: actions/checkout@v5
       - name: Verify staged release APK
         run: |
-          cp .release/railon-1.7.10-69.apk "$RUNNER_TEMP/railon.apk"
-          printf '%s  %s\n' 61e08c3e06f31bb3b44c599f91121059f74b86845bb484c79f805ae18b6f6fda "$RUNNER_TEMP/railon.apk" | sha256sum --check
+          cp .release/railon-1.7.11-70.apk "$RUNNER_TEMP/railon.apk"
+          printf '%s  %s\n' f30b25a8b8247e9c543c881c29a5488cba75a8ad94c745bed7c05b4273f5f6cd "$RUNNER_TEMP/railon.apk" | sha256sum --check
       - name: Upload to the draft release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          test "$(gh release view v1.7.10-69 --json isDraft --jq .isDraft)" = true
-          gh release upload v1.7.10-69 "$RUNNER_TEMP/railon.apk"
+          test "$(gh release view v1.7.11-70 --json isDraft --jq .isDraft)" = true
+          gh release upload v1.7.11-70 "$RUNNER_TEMP/railon.apk"
